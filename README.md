@@ -23,7 +23,7 @@ App desktop em **Rust + egui** para ativar/desativar o Windows 10/11 via KMS pú
 ```bash
 cargo build --release
 
-
+```
 
 Made for educational purposes only.
 
