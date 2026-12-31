@@ -1,0 +1,23 @@
+[package]
+name = "windows-activator-gui"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.29"
+winreg = "0.55"
+
+[profile.release]
+opt-level = "z"        # otimiza para tamanho, não velocidade
+lto = true             # link-time optimization: remove código morto entre crates
+codegen-units = 1      # menos unidades = melhor remoção de código
+panic = "abort"        # remove código de unwinding (economiza ~10-20%)
+strip = "symbols"      # remove tabela de símbolos e debug info
+debug = false          # sem informações de debug
+incremental = false
+
+[profile.release.package."*"]
+opt-level = "z"
+codegen-units = 1
+strip = "symbols"
+debug = false
