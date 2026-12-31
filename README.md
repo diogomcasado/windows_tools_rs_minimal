@@ -24,6 +24,12 @@ App desktop em **Rust + egui** para ativar/desativar o Windows 10/11 via KMS pú
 cargo build --release
 
 ```
+```bash
+upx --best --lzma xxx\target\release\windows-activator-gui.exe
+
+```
+
+
 
 Made for educational purposes only.
 
